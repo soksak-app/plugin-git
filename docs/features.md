@@ -3,6 +3,7 @@
 [한국어](features.ko.md)
 
 Items use the states `[ ]` waiting, `[~]` active, `[o]` complete, `[!]` held and `[-]` closed.
+- [~] G6 — P1: Release the `maker` field of `plugin.json` as version 0.0.3, which the registry format 4 build reads from the newest listed version. Remains: the push to main and the release run.
 - [o] G5 — P1: The package.json repository field names the repository by its https address, https://github.com/soksak-app/plugin-git, the form that the registry requires. Input: the field held the npm form git+https://github.com/soksak-app/plugin-git.git. Behavior: the field holds https://github.com/soksak-app/plugin-git. Verified: make check passes.
 - [o] F1250-6 — P1, follows core F1250: `plugin.json` declares the publisher `maker` as `soksak`, which the core plugin reader requires. Red: the `validateManifest` of the current core refused the manifest of HEAD with `plugin git: maker is required`. Green: the converted manifest passes `validateManifest`.
 - [o] F1250-6-1 — P1, linked to F1250-6: the manifest test lists the members of `plugin.json`, and the list holds `maker` after F1250-6 declared it. Red: `node --test test/manifest-shape.test.mjs` failed on the member list with `maker` as an extra member (the `make test` failure of the local CI gate). Green: the list holds `maker`, a test checks that the maker is `soksak`, and `test/manifest-shape.test.mjs` passes 9 of 9.
