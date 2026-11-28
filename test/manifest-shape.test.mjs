@@ -12,10 +12,14 @@ const pkg = JSON.parse(read("package.json"));
 
 // The members that the manifest of this plugin declares. A member that core lists later is added here with its test.
 // The plugin declares no sidebar set: a person places the section through the sidebar sets of the settings.
-const DECLARED_MEMBERS = ["id", "name", "description", "sections", "programs", "exposes"];
+const DECLARED_MEMBERS = ["id", "name", "description", "maker", "sections", "programs", "exposes"];
 
 test("plugin.json declares only the members of this plugin", () => {
   assert.deepEqual(Object.keys(manifest).sort(), [...DECLARED_MEMBERS].sort());
+});
+
+test("plugin.json declares the maker soksak", () => {
+  assert.equal(manifest.maker, "soksak");
 });
 
 test("plugin.json declares the identifier git and a description of one to two hundred characters", () => {
