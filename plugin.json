@@ -2,6 +2,7 @@
   "id": "git",
   "name": "git",
   "description": "git 설치 여부와 프로젝트 폴더의 git 저장소 상태를 사이드바 섹션에 보여 주고, git 설치 창과 git init을 버튼으로 실행한다.",
+  "maker": "soksak",
   "sections": [
     {
       "id": "git.status",

@@ -2,6 +2,7 @@
 
 [한국어](CHANGELOG.ko.md)
 
+- F1250-6: `plugin.json` declares `maker` as `soksak`, the publisher of the release organisation.
 - G4: The version is 0.0.2, so the release run publishes G3.
 - G3: The page `status.html` take the text, line and error colors from the theme tokens `--fg`, `--edge` and `--fail` instead of a palette of the system color scheme, so a dark window draws them light on its dark card.
 - G2: The workflows `ci.yml` and `release.yml` test, check and release the plugin; the version is 0.0.1.
