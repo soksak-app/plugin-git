@@ -2,6 +2,7 @@
 
 [English](CHANGELOG.md)
 
+- G5: package.json의 repository 필드는 registry가 요구하는 https://github.com/soksak-app/plugin-git 형식이다.
 - F1250-6: `plugin.json`이 `maker`를 `soksak`으로 선언한다. 배포 조직의 publisher다.
 - G4: version은 0.0.2이며 release run이 G3를 게시한다.
 - G3: `status.html` page가 system color scheme의 palette 대신 theme token `--fg`, `--edge`, `--fail`에서 글자, 선, 오류 색을 써서, dark window의 어두운 card 위에 밝게 그려진다.
