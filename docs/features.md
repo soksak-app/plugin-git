@@ -3,6 +3,7 @@
 [한국어](features.ko.md)
 
 Items use the states `[ ]` waiting, `[~]` active, `[o]` complete, `[!]` held and `[-]` closed.
+- [ ] G7 — P0, follows core release v0.0.61 and kit KR62: `package.json` takes `@soksak/plugin-api` from the release artifact of a core tag. Input: the dependency names a core commit instead of a release tag. Expected: the dependency is `https://github.com/soksak-app/core/releases/download/v0.0.61/soksak-plugin-api-0.0.61.tgz`, the lockfile follows it, and the unit tests pass. Waits for: the core release v0.0.61.
 - [~] G6 — P1: Release the `maker` field of `plugin.json` as version 0.0.3, which the registry format 4 build reads from the newest listed version. Remains: the push to main and the release run.
 - [o] G5 — P1: The package.json repository field names the repository by its https address, https://github.com/soksak-app/plugin-git, the form that the registry requires. Input: the field held the npm form git+https://github.com/soksak-app/plugin-git.git. Behavior: the field holds https://github.com/soksak-app/plugin-git. Verified: make check passes.
 - [o] F1250-6 — P1, follows core F1250: `plugin.json` declares the publisher `maker` as `soksak`, which the core plugin reader requires. Red: the `validateManifest` of the current core refused the manifest of HEAD with `plugin git: maker is required`. Green: the converted manifest passes `validateManifest`.
