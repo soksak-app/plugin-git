@@ -88,13 +88,13 @@ test("exposes declares the commands install, init and check without parameters, 
   assert.deepEqual(manifest.exposes.element.map((element) => element.name), ["git.status.install", "git.status.init", "git.status.check"]);
 });
 
-test("package.json names the plugin, its repository and the engine range of core 0.0.53", () => {
+test("package.json names the plugin, its repository and the engine range of core 0.0.61", () => {
   assert.equal(pkg.name, "@soksak/plugin-git");
   assert.match(pkg.version, /^\d+\.\d+\.\d+$/);
   assert.equal(pkg.private, true);
   assert.equal(pkg.type, "module");
   assert.equal(pkg.repository.url, "https://github.com/soksak-app/plugin-git");
-  assert.deepEqual(pkg.engines, { soksak: "^0.0.53" });
+  assert.deepEqual(pkg.engines, { soksak: "^0.0.61" });
   assert.deepEqual(pkg.files, ["plugin.json", "ui"]);
   assert.equal(pkg.scripts.test, "node --test --test-timeout=120000 test/");
 });

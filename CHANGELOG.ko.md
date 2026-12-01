@@ -2,6 +2,7 @@
 
 [English](CHANGELOG.md)
 
+- G8: engine 범위는 `^0.0.61`이다. core 0.0.60은 table에 없는 member가 든 manifest를 거부하므로 `maker` 필드를 읽는 첫 core가 0.0.61이다.
 - G6: version은 0.0.3이고, registry format 4 build가 목록에 오른 최신 version에서 읽는 `plugin.json`의 `maker` 필드를 release한다.
 - G5: package.json의 repository 필드는 registry가 요구하는 https://github.com/soksak-app/plugin-git 형식이다.
 - F1250-6: `plugin.json`이 `maker`를 `soksak`으로 선언한다. 배포 조직의 publisher다.

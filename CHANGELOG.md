@@ -2,6 +2,7 @@
 
 [한국어](CHANGELOG.ko.md)
 
+- G8: The engine range is `^0.0.61`, the first core that reads the `maker` field, because core 0.0.60 refuses a manifest with a member its table does not list.
 - G6: The version is 0.0.3, which releases the `maker` field of `plugin.json` for the registry format 4 build, which reads it from the newest listed version.
 - G5: The package.json repository field is https://github.com/soksak-app/plugin-git, the form that the registry requires.
 - F1250-6: `plugin.json` declares `maker` as `soksak`, the publisher of the release organisation.
