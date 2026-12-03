@@ -2,6 +2,7 @@
 
 [English](CHANGELOG.md)
 
+- G6: version 0.0.3가 릴리즈됐다.
 - G7: `@soksak/plugin-api`는 `plugin.json`의 `maker` 필드를 받는 core v0.0.61의 release 파일에서 온다.
 - G8: engine 범위는 `^0.0.61`이다. core 0.0.60은 table에 없는 member가 든 manifest를 거부하므로 `maker` 필드를 읽는 첫 core가 0.0.61이다.
 - G6: version은 0.0.3이고, registry format 4 build가 목록에 오른 최신 version에서 읽는 `plugin.json`의 `maker` 필드를 release한다.
